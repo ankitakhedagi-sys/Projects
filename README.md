@@ -51,4 +51,3 @@ The fan operates at different PWM speeds based on temperature when motion is det
 
 The implementation uses non-blocking timing with `millis()` for motion and temperature monitoring.
 
-Source code: [`mini-project.md`](mini-project.md)
